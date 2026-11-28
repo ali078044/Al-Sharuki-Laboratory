@@ -1,6 +1,6 @@
 /* مختبر الفيزياء التفاعلي — العمل دون إنترنت. VER changes with every build, so a new upload replaces the old copy. */
-const VER = '38c9978f59', CACHE = 'lab-' + VER, FONTS = 'lab-fonts', KEEP = 'lab-keep-1';
-const CORE = ['./', 'pro.bin?b=5f7771e567', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
+const VER = '693f9b8dd0', CACHE = 'lab-' + VER, FONTS = 'lab-fonts', KEEP = 'lab-keep-1';
+const CORE = ['./', 'pro.bin?b=b245af9aaf', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
